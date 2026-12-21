@@ -1,0 +1,94 @@
+1:"$Sreact.fragment"
+2:I[9185,["7177","static/chunks/app/layout-a272a9b800abd621.js"],""]
+3:I[6282,["7177","static/chunks/app/layout-a272a9b800abd621.js"],"ThemeProvider"]
+4:I[5089,[],""]
+5:I[6693,[],""]
+6:I[983,["1085","static/chunks/1085-87d1eb80fa20fb58.js","4796","static/chunks/4796-4d4501ada973725a.js","1816","static/chunks/app/(public)/layout-275ece62afef5d82.js"],"ReturnNavigationProvider"]
+7:I[8526,["1085","static/chunks/1085-87d1eb80fa20fb58.js","4796","static/chunks/4796-4d4501ada973725a.js","1816","static/chunks/app/(public)/layout-275ece62afef5d82.js"],"PreviewFeedbackWidget"]
+8:I[983,["1085","static/chunks/1085-87d1eb80fa20fb58.js","4796","static/chunks/4796-4d4501ada973725a.js","1816","static/chunks/app/(public)/layout-275ece62afef5d82.js"],"FloatingBackPill"]
+9:I[2642,["1085","static/chunks/1085-87d1eb80fa20fb58.js","4796","static/chunks/4796-4d4501ada973725a.js","1816","static/chunks/app/(public)/layout-275ece62afef5d82.js"],"GlobalFooter"]
+d:I[467,[],""]
+:HL["/Naptosa-National-Build/_next/static/css/ca76aff26ad98149.css","style"]
+:HL["/Naptosa-National-Build/_next/static/css/dceefe9d0429dbf1.css","style"]
+:HL["/Naptosa-National-Build/_next/static/css/f81f17d4b32de729.css","style"]
+0:{"P":null,"b":"0L2EvHoVTGqlger9YX8g_","p":"/Naptosa-National-Build","c":["","news","salary-mandate-for-financial-year-2022-2023",""],"i":false,"f":[[["",{"children":["(public)",{"children":["news",{"children":[["slug","salary-mandate-for-financial-year-2022-2023","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Naptosa-National-Build/_next/static/css/ca76aff26ad98149.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/Naptosa-National-Build/_next/static/css/dceefe9d0429dbf1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/Naptosa-National-Build/_next/static/css/f81f17d4b32de729.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en-ZA","suppressHydrationWarning":true,"className":"__variable_f8634f __variable_cb4ec8 __variable_1852cb","children":["$","body",null,{"className":"min-h-[100dvh] bg-[var(--naptosa-bg)] text-[var(--naptosa-ink)] antialiased selection:bg-[var(--naptosa-gold-fill)] selection:text-[var(--naptosa-navy)]","children":[["$","$L2",null,{"id":"naptosa-theme-init","strategy":"beforeInteractive","children":"(function(){try{var t=localStorage.getItem('naptosa-theme');if(t==='dark'){document.documentElement.classList.add('dark');document.documentElement.dataset.theme='dark';document.documentElement.style.colorScheme='dark';}else{document.documentElement.classList.remove('dark');document.documentElement.dataset.theme='light';document.documentElement.style.colorScheme='light';}}catch(e){}})();"}],["$","$L2",null,{"src":"/Naptosa-National-Build/engine/scrollcraft.js","strategy":"beforeInteractive"}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]]}],{"children":["(public)",["$","$1","c",{"children":[null,["$","$L6",null,{"children":[["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:f:0:1:1:props:children:1:props:children:props:children:2:props:children:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:f:0:1:1:props:children:1:props:children:props:children:2:props:children:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:f:0:1:1:props:children:1:props:children:props:children:2:props:children:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:f:0:1:1:props:children:1:props:children:props:children:2:props:children:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{}]]}]]}],{"children":["news",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","salary-mandate-for-financial-year-2022-2023","d"],"$La",{"children":["__PAGE__","$Lb",{},null,false]},null,false]},null,false]},null,false]},null,false],"$Lc",false]],"m":"$undefined","G":["$d",[]],"s":false,"S":true}
+f:I[4548,[],"OutletBoundary"]
+11:I[9357,[],"AsyncMetadataOutlet"]
+13:I[4548,[],"ViewportBoundary"]
+15:I[4548,[],"MetadataBoundary"]
+16:"$Sreact.suspense"
+a:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+b:["$","$1","c",{"children":["$Le",null,["$","$Lf",null,{"children":["$L10",["$","$L11",null,{"promise":"$@12"}]]}]]}]
+c:["$","$1","h",{"children":[null,[["$","$L13",null,{"children":"$L14"}],null],["$","$L15",null,{"children":["$","div",null,{"hidden":true,"children":["$","$16",null,{"fallback":null,"children":"$L17"}]}]}]]}]
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#FAF8F5"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#071527"}]]
+10:null
+18:I[1381,[],"IconMark"]
+12:{"metadata":[["$","title","0",{"children":"Salary Mandate For Financial Year 2022/2023 — NAPTOSA News"}],["$","meta","1",{"name":"description","content":"SALARY MANDATE FOR FINANCIAL YEAR 2022/2023 The Employer presented a Draft Agreement at a special Council meeting held on 30 August 2022. The contents of the Ag"}],["$","link","2",{"rel":"icon","href":"/Naptosa-National-Build/icon.png?d578e2fdba983e5a","type":"image/png","sizes":"128x128"}],["$","$L18","3",{}]],"error":null,"digest":"$undefined"}
+17:"$12:metadata"
+19:I[5218,["1085","static/chunks/1085-87d1eb80fa20fb58.js","4796","static/chunks/4796-4d4501ada973725a.js","3272","static/chunks/3272-796029200c010b3f.js","4831","static/chunks/4831-c0fef5cbbd1075f8.js","8205","static/chunks/app/(public)/news/%5Bslug%5D/page-ca33c03192c31b18.js"],"NewsArticle"]
+1a:T14bd,<h2>SALARY MANDATE FOR FINANCIAL YEAR 2022/2023</h2>
+<p><img src="/Naptosa-National-Build/harvest/media/2022/03/NAPTOSA_logo-large.png" alt="" width="300" height="358"></p>
+<p>The Employer presented a Draft Agreement at a special Council meeting held on 30 August 2022. The contents of the Agreement are as follows:</p>
+<p>AGREEMENT ON THE PAYMENT OF A SALARY ADJUSTMENT IN THE PUBLIC SERVICE FOR THE FINANCIAL YEAR 2022/2023</p>
+<p>1. OBJECTIVE</p>
+<p>To provide for an agreement on the payment of a salary adjustment for employees employed in the public service</p>
+<p>for the financial year 1 April 2022 to 31 March 2023</p>
+<ol>
+<li>SCOPE
+<p>2.1 This agreement binds the state as employer and all employees who: 2.1.1. Are employed by the State; and<br>
+2.1.2. Fall within the registered scope of the Council.</p></li>
+<li>NOTING THAT
+<ol>
+<li>3.1 &nbsp;Government has been paying the non-pensionable cash allowance as provided for in clause 3.3 of PSCBC
+<p>Resolution 1 of 2021; and</p></li>
+<li>3.2 &nbsp;Government may introduce measures in consultation with organised labour to source the additional funding
+<p>required to cover the baseline increase provided</p>
+<p>for in this agreement.</p></li>
+</ol>
+</li>
+<li>PARTIES AGREE AS FOLLOWS
+<ol>
+<li>4.1 &nbsp;That the employer shall pay the employees on levels 1 – 12 employed in the Public Service a salary increase
+<p>for the financial year 2022/23 packaged as follows:</p>
+<ol>
+<li>4.1.1 &nbsp;Non pensionable cash allowance; and Pensionable salary adjustment</li>
+<li>4.1.2 &nbsp;Non-Pensionable Cash Allowance:</li>
+</ol>
+</li>
+<li>4.2 &nbsp;Non-Pensionable Cash Allowance</li>
+</ol>
+</li>
+</ol>
+<p>4.2.1 The employer will continue to pay to all employees who were employed on or after 1 April 2022 a</p>
+<p>monthly non-pensionable cash allowance as follows:</p>
+<p><img src="/Naptosa-National-Build/harvest/media/2022/11/Monthly-non-pensionable-cash-allowance.png" alt="Monthly non-pensionable cash allowance" width="589" height="419"></p>
+<ol>
+<li>4.2.2 &nbsp;The non-pensionable cash allowance payable to salary levels 1 – 12 shall continue to be paid until 31 March 2023 as per the table in clause 4.2.1 above; and</li>
+<li>4.2.3 &nbsp;Employees who are appointed on a part-time basis, i.e., 6/8, 5/8 and 3/8, will receive the portion of the non-pensionable cash allowance payable in terms of their contractual appointment.</li>
+</ol>
+<p>4.3 Pensionable Salary Increase</p>
+<ol>
+<li>4.3.1 &nbsp;The employer shall pay a 3% pensionable salary adjustment to all employees on salary levels 1 – 12
+<p>employed in the public service on or before 1 April 2022; and</p></li>
+<li>4.3.2 &nbsp;Notwithstanding clause 3.2 of this agreement, the pensionable salary adjustment payable as per
+<p>clause 4.3.1 shall be implemented back dated to the 1st April 2022, with immediate effect when this</p>
+<p>agreement enjoys a majority as provided for in the constitution of Council.</p></li>
+<li>4.3.3 &nbsp;The process in clause 3.2 shall not in any way delay or stop the implementation of the adjustment as
+<p>per clause 4.3.1</p></li>
+</ol>
+<p>5 PAY PROGRESSION<br>
+The employer shall process the payment of the pay progression to all qualifying employees employed in the public service in respect of the applicable performance cycles in terms of any or all PSCBC and Sectoral Agreements regulating pay progression.</p>
+<p>6 GOVERNMENT EMPLOYEE HOUSING SCHEME (GEHS): ROADMAP TOWARDS THE ESTABLISHMENT OF A GOVERNMENT COMPONENT</p>
+<p>6.1 Parties agree to expedite the decisions on the implementation of the GEHS as agreed to during the Public Service Summit and as entrenched in PSCBC Resolution 1 of 2022 and it’s agreed to implementation plan.</p>
+<p>6.2 The scheme is currently incubated within the DPSA programme with a view of defining and consolidating service and product offering. This incubation is a phased-in process that will lead to an appropriate organisational form capable of sustaining itself.</p>
+<p>6.3 Parties, therefore, agree to adopt the following roadmap towards the establishment an appropriate organisational form as a delivery mode for the Government Employee Housing Scheme (GEHS):</p>
+<p>7 COMPLIANCE CLAUSE</p>
+<p>The employer duly represented by the Department of Public Service and Administration warrants that it has the requisite authority and National Treasury approval to conclude this agreement. In particular, the employer warrants that, in concluding this agreement, it has complied with:<br>
+7.1 The Public Service Act 103 of 1994 (as amended); and</p>
+<p>7.2 Regulations 78 and 79 of the Public Service Regulations, 2016.</p>
+<p>8 DISPUTE RESOLUTION</p>
+<p>If there is a dispute about the interpretation or application of this agreement any party may refer the matter to the Council for resolution in terms of the dispute resolution procedure of the Council.</p>
+<p>To enable NAPTOSA to make an informed decision concerning the draft agreement, a survey will be conducted among members. The survey is strictly for NAPTOSA members only (hence the need for your NAP Number). Members will be presented with two options, to either accept or reject the proposed agreement by the employer.</p>
+<p>Click on the link to complete the survey: NAPTOSA MEMBER MANDATE SURVEY</p>
+<p>MR B.L MANUEL EXECUTIVE DIRECTOR</p>
+e:["$","$L19",null,{"article":{"slug":"salary-mandate-for-financial-year-2022-2023","title":"Salary Mandate For Financial Year 2022/2023","category":"News","year":2022,"publishedAt":"2022-11-18T01:01:00.000Z","heroUrl":"/api/media/file/harvest/media/2022/11/Naptosa-blog-image.jpg","heroAlt":"Blog Image","safeHtml":"$1a","pdfUrls":[]}}]

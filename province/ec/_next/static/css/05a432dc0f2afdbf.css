@@ -11,3 +11,22 @@ body:has([data-story]) [data-feedback-trigger] {
 body:has([data-story]) [data-feedback-trigger] span {
  writing-mode:horizontal-tb; transform:none; rotate:none;
 }
+
+/* A feedback drawer must sit above both sets of navigation controls. */
+body > [role="dialog"][aria-labelledby="preview-feedback-drawer-title"] {z-index:10000!important;}
+body:has([data-story]) div:has(>[data-feedback-trigger]){
+ padding-bottom:calc(5.75rem + env(safe-area-inset-bottom));
+}
+@media(max-width:760px){
+ body div:has(>[data-feedback-trigger]) {
+  position:static; transform:none; translate:none; display:flex; justify-content:center;
+  padding:1rem 1rem calc(5.75rem + env(safe-area-inset-bottom));
+ }
+ body [data-feedback-trigger] {
+  flex-direction:row; border-radius:2rem; border-width:2px; min-height:44px;
+  padding:0.65rem 1rem; font-size:0.875rem;
+ }
+ body [data-feedback-trigger] span {
+  writing-mode:horizontal-tb; transform:none; rotate:none;
+ }
+}
